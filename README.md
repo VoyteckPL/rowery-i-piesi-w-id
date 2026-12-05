@@ -1,5 +1,9 @@
 # 🚲 Rowery i piesi w iD
 
+## [⬇️ POBIERZ WTYCZKĘ (wersja 0.1.0, zip)](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id-0.1.0.zip)
+
+Potem: rozpakuj → `chrome://extensions` → Tryb dewelopera → Załaduj rozpakowane ([instrukcja z obrazkami niżej](#instalacja-w-chrome--edge-krok-po-kroku)).
+
 Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstreetmap.org. Pokazuje na żywo, w rzeczywistej szerokości, to, co zmapowano: drogi z pasami ruchu, **drogi dla rowerów, chodniki, ciągi pieszo-rowerowe, pasy rowerowe, przejścia dla pieszych i przejazdy dla rowerzystów**. Zaznaczasz drogę w iD, a obok otwiera się okno, w którym zmienisz rodzaj, strony DDR i chodnika, szerokość, nawierzchnię i oznakowanie przejścia.
 
 > ⚠️ **To wersja testowa 0.1.** Może mieć błędy, a niektóre skrzyżowania mogą wyglądać dziwnie. Jeśli coś jest nie tak, [zgłoś problem](../../issues/new/choose) i dołącz **zrzut ekranu** oraz **link do miejsca w OSM**. Każde zgłoszenie pomaga.
@@ -8,7 +12,7 @@ Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstree
 
 ## Pobierz
 
-**[⬇️ rowery-w-id-0.1.0.zip](pobierz/rowery-w-id-0.1.0.zip)** (kliknij plik, potem przycisk „Download raw file” ⬇️ po prawej)
+**[⬇️ rowery-w-id-0.1.0.zip](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id-0.1.0.zip)** – plik pobierze się od razu.
 
 ## Instalacja w Chrome / Edge (krok po kroku)
 
