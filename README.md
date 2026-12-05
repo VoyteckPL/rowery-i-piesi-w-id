@@ -2,7 +2,7 @@
 
 **Najnowsza wersja: <!--w-->0.1.6<!--/w-->** · <!--d-->2026-12-05<!--/d-->
 
-## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.6<!--/w-->, zip)](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id.zip)
+## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.6<!--/w-->, zip)](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.6)
 
 Potem: rozpakuj → `chrome://extensions` → Tryb dewelopera → Załaduj rozpakowane ([instrukcja z obrazkami niżej](#instalacja-w-chrome--edge-krok-po-kroku)).
 
@@ -14,7 +14,7 @@ Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstree
 
 ## Pobierz
 
-**[⬇️ rowery-w-id.zip](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id.zip)** – plik pobierze się od razu.
+**[⬇️ rowery-w-id.zip](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.6)** – plik pobierze się od razu.
 
 ## Instalacja w Chrome / Edge (krok po kroku)
 
