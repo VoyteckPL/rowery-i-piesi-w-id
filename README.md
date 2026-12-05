@@ -1,10 +1,10 @@
 # 🚲 Rowery i piesi w iD
 
-## [⬇️ POBIERZ WTYCZKĘ (wersja 0.1.0, zip)](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id-0.1.0.zip)
+## [⬇️ POBIERZ WTYCZKĘ (najnowsza wersja, zip)](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id.zip)
 
 Potem: rozpakuj → `chrome://extensions` → Tryb dewelopera → Załaduj rozpakowane ([instrukcja z obrazkami niżej](#instalacja-w-chrome--edge-krok-po-kroku)).
 
-Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstreetmap.org. Pokazuje na żywo, w rzeczywistej szerokości, to, co zmapowano: drogi z pasami ruchu, **drogi dla rowerów, chodniki, ciągi pieszo-rowerowe, pasy rowerowe, przejścia dla pieszych i przejazdy dla rowerzystów**. Zaznaczasz drogę w iD, a obok otwiera się okno, w którym zmienisz rodzaj, strony DDR i chodnika, szerokość, nawierzchnię i oznakowanie przejścia.
+Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstreetmap.org. Pokazuje na żywo, w rzeczywistej szerokości, to, co zmapowano: drogi z pasami ruchu (także autostrady i ekspresowe z łącznicami), **drogi dla rowerów, chodniki, ciągi pieszo-rowerowe, pasy rowerowe, przejścia dla pieszych i przejazdy dla rowerzystów**. Zaznaczasz drogę w iD, a obok otwiera się okno, w którym zmienisz rodzaj, strony DDR i chodnika, szerokość, nawierzchnię i oznakowanie przejścia.
 
 > ⚠️ **To wersja testowa 0.1.** Może mieć błędy, a niektóre skrzyżowania mogą wyglądać dziwnie. Jeśli coś jest nie tak, [zgłoś problem](../../issues/new/choose) i dołącz **zrzut ekranu** oraz **link do miejsca w OSM**. Każde zgłoszenie pomaga.
 
@@ -12,7 +12,7 @@ Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstree
 
 ## Pobierz
 
-**[⬇️ rowery-w-id-0.1.0.zip](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id-0.1.0.zip)** – plik pobierze się od razu.
+**[⬇️ rowery-w-id.zip](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id.zip)** – plik pobierze się od razu.
 
 ## Instalacja w Chrome / Edge (krok po kroku)
 
@@ -49,6 +49,10 @@ Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://ex
 - 👁 (pod górnym paskiem) chowa nakładkę, a suwak obok ustawia przezroczystość asfaltu.
 - **tekstury** w górnym pasku włącza tekstury nawierzchni (kostka, płyty, żwir…). Domyślnie są wyłączone, bo przy wielu drogach obciążają komputer.
 - Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
+
+## Zmiany
+- **0.1.1** – autostrady i drogi ekspresowe (z łącznicami) rysowane jak reszta dróg. Jeśli masz też wtyczkę „Pasy w iD”, wyłącz ją w górnym pasku, żeby autostrady nie rysowały się dwa razy.
+- **0.1.0** – pierwsza wersja testowa.
 
 ## Zgłaszanie problemów
 [**Nowe zgłoszenie →**](../../issues/new/choose)
