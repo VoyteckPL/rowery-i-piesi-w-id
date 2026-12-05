@@ -47,11 +47,15 @@ Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://ex
   - **Przejścia i przejazdy**: oznakowanie (zebra…), sygnalizacja.
 - Każda zmiana w oknie to zwykła edycja w iD: działa **Cofnij** (Ctrl+Z), a zmiany wysyłasz do OSM sam przyciskiem **Zapisz**. Wtyczka nic nie wysyła sama.
 - ☰ (prawy górny róg mapy) to menu warstw: asfalt, krawędzie, linie, oznakowanie, elementy skrzyżowań, DDR i chodniki, linie i punkty OSM, osie pasów.
-- 👁 (pod górnym paskiem) chowa nakładkę, a suwak obok ustawia przezroczystość asfaltu.
-- **tekstury** w górnym pasku włącza tekstury nawierzchni (kostka, płyty, żwir…). Domyślnie są wyłączone, bo przy wielu drogach obciążają komputer.
+- Pasek w górnym pasku iD (same ikony):
+  - 🚲 włącza / wyłącza wtyczkę, suwak obok ustawia przezroczystość asfaltu,
+  - ▦ tekstury nawierzchni (kostka, płyty, żwir…) – domyślnie wyłączone, bo przy wielu drogach obciążają komputer,
+  - 🛣 pokazuje w iD tylko drogi samochodowe, serwisowe i chodniki, jako cienkie kreski (drugi klik przywraca wszystko),
+  - ◌ chowa wszystkie obiekty iD, żeby zobaczyć sam render.
 - Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
 
 ## Zmiany
+- **0.1.4** – pasek w iD z ikonami: 🚲 włącznik + suwak przezroczystości asfaltu, ▦ tekstury, 🛣 tylko drogi / serwisowe / chodniki jako cienkie kreski, ◌ ukrycie wszystkich obiektów iD (sam render).
 - **0.1.3** – dużo szybciej (przesuwanie mapy bez przeliczania, skrzyżowania liczone kilka razy szybciej), rysowanie od zoomu 18, piktogramy roweru i pieszego, menu ☰ przy prawej krawędzi, kategorie menu się rozwijają.
 - **0.1.2** – menu warstw ☰ w prawym górnym rogu mapy: asfalt, krawędzie, linie, oznakowanie, elementy skrzyżowań, DDR i chodniki, linie i punkty OSM, osie pasów, tekstury.
 - **0.1.1** – autostrady i drogi ekspresowe (z łącznicami) rysowane jak reszta dróg. Jeśli masz też wtyczkę „Pasy w iD”, wyłącz ją w górnym pasku, żeby autostrady nie rysowały się dwa razy.
