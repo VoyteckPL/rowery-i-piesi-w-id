@@ -1,8 +1,8 @@
 # 🚲 Rowery i piesi w iD
 
-**Najnowsza wersja: <!--w-->0.1.6<!--/w-->** · <!--d-->2026-12-05<!--/d-->
+**Najnowsza wersja: <!--w-->0.1.7<!--/w-->** · <!--d-->2026-12-05<!--/d-->
 
-## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.6<!--/w-->, zip)](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.6)
+## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.7<!--/w-->, zip)](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.7)
 
 Potem: rozpakuj → `chrome://extensions` → Tryb dewelopera → Załaduj rozpakowane ([instrukcja z obrazkami niżej](#instalacja-w-chrome--edge-krok-po-kroku)).
 
@@ -14,7 +14,7 @@ Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstree
 
 ## Pobierz
 
-**[⬇️ rowery-w-id.zip](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.6)** – plik pobierze się od razu.
+**[⬇️ rowery-w-id.zip](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.7)** – plik pobierze się od razu.
 
 ## Instalacja w Chrome / Edge (krok po kroku)
 
@@ -57,6 +57,7 @@ Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://ex
 - Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
 
 ## Zmiany
+- **0.1.7** – przesuwanie i zoom zawsze jednym gotowym obrazem (nowy render podmienia go po cichu), bez krawędzi i granicy skrzyżowania.
 - **0.1.6** – płynne przesuwanie i zoom: render składany w jeden gotowy obraz, który jedzie razem z mapą; liczenie sceny dopiero, gdy mapa stoi.
 - **0.1.5** – płynne przesuwanie i zoom (warstwa jedzie razem z mapą, przerysowanie po zatrzymaniu, bez przeskakiwania), szybsze rysowanie; oś OSM z okna drogi zapisuje się w tagach placement (autostrady też: pasy, kierunki, oś); okno drogi bez sekcji Tagi OSM.
 - **0.1.4** – pasek w iD z ikonami: 🚲 włącznik + suwak przezroczystości asfaltu, ▦ tekstury, 🛣 tylko drogi / serwisowe / chodniki jako cienkie kreski, ◌ ukrycie wszystkich obiektów iD (sam render).
