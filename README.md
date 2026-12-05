@@ -37,7 +37,7 @@ Wpisz `about:debugging#/runtime/this-firefox` → **Załaduj tymczasowy dodatek�
 Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://extensions` kliknij ⟳ przy wtyczce i odśwież iD.
 
 ## Jak używać
-- Przybliż mapę do poziomu ~16 lub bliżej (jak do edycji w iD).
+- Przybliż mapę do poziomu 18 lub bliżej – wcześniej wtyczka nic nie rysuje (żeby nie obciążać komputera).
 - **Zaznacz drogę w iD** (klik w linię). W lewym dolnym rogu mapy otworzy się okno drogi:
 
   ![Okno drogi](img/7-okno.png)
@@ -52,6 +52,7 @@ Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://ex
 - Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
 
 ## Zmiany
+- **0.1.3** – dużo szybciej (przesuwanie mapy bez przeliczania, skrzyżowania liczone kilka razy szybciej), rysowanie od zoomu 18, piktogramy roweru i pieszego, menu ☰ przy prawej krawędzi, kategorie menu się rozwijają.
 - **0.1.2** – menu warstw ☰ w prawym górnym rogu mapy: asfalt, krawędzie, linie, oznakowanie, elementy skrzyżowań, DDR i chodniki, linie i punkty OSM, osie pasów, tekstury.
 - **0.1.1** – autostrady i drogi ekspresowe (z łącznicami) rysowane jak reszta dróg. Jeśli masz też wtyczkę „Pasy w iD”, wyłącz ją w górnym pasku, żeby autostrady nie rysowały się dwa razy.
 - **0.1.0** – pierwsza wersja testowa.
