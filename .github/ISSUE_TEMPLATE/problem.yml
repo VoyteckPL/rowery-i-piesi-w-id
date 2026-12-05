@@ -1,0 +1,33 @@
+name: 🐞 Problem / błąd
+description: Coś wygląda źle albo nie działa (to wersja testowa – każde zgłoszenie pomaga)
+labels: ["błąd"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dzięki za zgłoszenie! Najbardziej pomaga **zrzut ekranu** i **link do miejsca w OSM**.
+        Link skopiujesz z paska adresu iD albo z openstreetmap.org (np. `https://www.openstreetmap.org/#map=19/54.48512/18.54573` albo `https://www.openstreetmap.org/way/123456`).
+  - type: input
+    id: link
+    attributes:
+      label: Link do miejsca w OSM
+      placeholder: https://www.openstreetmap.org/way/123456
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co jest nie tak?
+      description: Co widzisz, a co powinno być (np. „DDR po złej stronie”, „przejazd nie dochodzi do krawędzi jezdni”).
+    validations:
+      required: true
+  - type: textarea
+    id: zrzut
+    attributes:
+      label: Zrzut ekranu
+      description: Przeciągnij tu obrazek (albo wklej Ctrl+V).
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja wtyczki i przeglądarka
+      placeholder: 0.1.0, Chrome 131

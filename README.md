@@ -1,0 +1,64 @@
+# 🚲 Rowery i piesi w iD
+
+Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstreetmap.org. Pokazuje na żywo, w rzeczywistej szerokości, to, co zmapowano: drogi z pasami ruchu, **drogi dla rowerów, chodniki, ciągi pieszo-rowerowe, pasy rowerowe, przejścia dla pieszych i przejazdy dla rowerzystów**. Zaznaczasz drogę w iD, a obok otwiera się okno, w którym zmienisz rodzaj, strony DDR i chodnika, szerokość, nawierzchnię i oznakowanie przejścia.
+
+> ⚠️ **To wersja testowa 0.1.** Może mieć błędy, a niektóre skrzyżowania mogą wyglądać dziwnie. Jeśli coś jest nie tak, [zgłoś problem](../../issues/new/choose) i dołącz **zrzut ekranu** oraz **link do miejsca w OSM**. Każde zgłoszenie pomaga.
+
+![Wtyczka w edytorze iD](img/5-id.png)
+
+## Pobierz
+
+**[⬇️ rowery-w-id-0.1.0.zip](pobierz/rowery-w-id-0.1.0.zip)** (kliknij plik, potem przycisk „Download raw file” ⬇️ po prawej)
+
+## Instalacja w Chrome / Edge (krok po kroku)
+
+1. **Rozpakuj** pobrany zip (prawy klik → „Wyodrębnij wszystkie…”). Powstanie folder `rowery-w-id`. Zostaw go w stałym miejscu, bo przeglądarka czyta wtyczkę z tego folderu.
+2. Wpisz w pasku adresu **`chrome://extensions`** (w Edge: `edge://extensions`) i włącz **Tryb dewelopera** w prawym górnym rogu.
+
+   ![Tryb dewelopera](img/2-tryb.png)
+3. Kliknij **Załaduj rozpakowane** i wskaż folder `rowery-w-id` (ten, w którym jest plik `manifest.json`).
+
+   ![Załaduj rozpakowane](img/3-zaladuj.png)
+4. Wtyczka pojawi się na liście. Gotowe.
+
+   ![Wtyczka zainstalowana](img/4-gotowe.png)
+5. Otwórz edytor iD (openstreetmap.org → **Edytuj**) albo odśwież go (F5). W górnym pasku iD pojawi się przełącznik **🚲 Rowery i piesi**.
+
+   ![Przełącznik w górnym pasku iD](img/6-pasek.png)
+
+### Firefox
+Wpisz `about:debugging#/runtime/this-firefox` → **Załaduj tymczasowy dodatek…** → wskaż plik `manifest.json` w rozpakowanym folderze. Firefox usuwa taki dodatek po zamknięciu przeglądarki, więc po restarcie trzeba go załadować znowu.
+
+### Aktualizacja
+Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://extensions` kliknij ⟳ przy wtyczce i odśwież iD.
+
+## Jak używać
+- Przybliż mapę do poziomu ~16 lub bliżej (jak do edycji w iD).
+- **Zaznacz drogę w iD** (klik w linię). W lewym dolnym rogu mapy otworzy się okno drogi:
+
+  ![Okno drogi](img/7-okno.png)
+  - **Rodzaj**: chodnik, DDR, ciąg pieszo-rowerowy (wspólny / rozdzielony), przejście, przejazd, przejście z przejazdem.
+  - **Strony**: po której stronie jest DDR, a po której chodnik (podgląd po zamianie).
+  - **Szerokość i nawierzchnia** każdej części.
+  - **Przejścia i przejazdy**: oznakowanie (zebra…), sygnalizacja.
+- Każda zmiana w oknie to zwykła edycja w iD: działa **Cofnij** (Ctrl+Z), a zmiany wysyłasz do OSM sam przyciskiem **Zapisz**. Wtyczka nic nie wysyła sama.
+- 👁 (pod górnym paskiem) chowa nakładkę, a suwak obok ustawia przezroczystość asfaltu.
+- **tekstury** w górnym pasku włącza tekstury nawierzchni (kostka, płyty, żwir…). Domyślnie są wyłączone, bo przy wielu drogach obciążają komputer.
+- Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
+
+## Zgłaszanie problemów
+[**Nowe zgłoszenie →**](../../issues/new/choose)
+
+Najbardziej pomaga:
+- **link do miejsca w OSM** (z paska adresu iD albo `https://www.openstreetmap.org/way/…`),
+- **zrzut ekranu** (Win + Shift + S, potem Ctrl+V w zgłoszeniu),
+- krótki opis: co widać, a co powinno być.
+
+## Wsparcie ☕
+Jeśli wtyczka Ci się przydaje, możesz postawić mi kawę: **[buycoffee.to/wojciech-racek](https://buycoffee.to/wojciech-racek)**
+
+---
+
+**English:** browser extension for the iD editor (openstreetmap.org) that renders cycleways, sidewalks, shared paths, bike lanes, crossings and lanes live, with a panel to edit their tags. Test version 0.1, so expect bugs. Please report problems with a screenshot and an OSM link. Install: unzip, `chrome://extensions` → Developer mode → Load unpacked.
+
+Wtyczka zawiera [Leaflet](https://leafletjs.com) (BSD-2-Clause, `LICENSE-leaflet.txt`). Nie jest powiązana z OpenStreetMap Foundation.
