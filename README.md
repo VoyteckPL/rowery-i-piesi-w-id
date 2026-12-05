@@ -1,8 +1,8 @@
 # 🚲 Rowery i piesi w iD
 
-**Najnowsza wersja: <!--w-->0.1.4<!--/w-->** · <!--d-->2026-12-05<!--/d-->
+**Najnowsza wersja: <!--w-->0.1.5<!--/w-->** · <!--d-->2026-12-05<!--/d-->
 
-## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.4<!--/w-->, zip)](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id.zip)
+## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.5<!--/w-->, zip)](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id.zip)
 
 Potem: rozpakuj → `chrome://extensions` → Tryb dewelopera → Załaduj rozpakowane ([instrukcja z obrazkami niżej](#instalacja-w-chrome--edge-krok-po-kroku)).
 
@@ -57,6 +57,7 @@ Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://ex
 - Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
 
 ## Zmiany
+- **0.1.5** – płynne przesuwanie i zoom (warstwa jedzie razem z mapą, przerysowanie po zatrzymaniu, bez przeskakiwania), szybsze rysowanie; oś OSM z okna drogi zapisuje się w tagach placement (autostrady też: pasy, kierunki, oś); okno drogi bez sekcji Tagi OSM.
 - **0.1.4** – pasek w iD z ikonami: 🚲 włącznik + suwak przezroczystości asfaltu, ▦ tekstury, 🛣 tylko drogi / serwisowe / chodniki jako cienkie kreski, ◌ ukrycie wszystkich obiektów iD (sam render).
 - **0.1.3** – dużo szybciej (przesuwanie mapy bez przeliczania, skrzyżowania liczone kilka razy szybciej), rysowanie od zoomu 18, piktogramy roweru i pieszego, menu ☰ przy prawej krawędzi, kategorie menu się rozwijają.
 - **0.1.2** – menu warstw ☰ w prawym górnym rogu mapy: asfalt, krawędzie, linie, oznakowanie, elementy skrzyżowań, DDR i chodniki, linie i punkty OSM, osie pasów, tekstury.
