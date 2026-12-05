@@ -1,6 +1,8 @@
 # 🚲 Rowery i piesi w iD
 
-## [⬇️ POBIERZ WTYCZKĘ (najnowsza wersja, zip)](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id.zip)
+**Najnowsza wersja: <!--w-->0.1.4<!--/w-->** · <!--d-->2026-12-05<!--/d-->
+
+## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.4<!--/w-->, zip)](https://github.com/VoyteckPL/rowery-i-piesi-w-id/raw/main/pobierz/rowery-w-id.zip)
 
 Potem: rozpakuj → `chrome://extensions` → Tryb dewelopera → Załaduj rozpakowane ([instrukcja z obrazkami niżej](#instalacja-w-chrome--edge-krok-po-kroku)).
 
