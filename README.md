@@ -46,11 +46,13 @@ Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://ex
   - **Szerokość i nawierzchnia** każdej części.
   - **Przejścia i przejazdy**: oznakowanie (zebra…), sygnalizacja.
 - Każda zmiana w oknie to zwykła edycja w iD: działa **Cofnij** (Ctrl+Z), a zmiany wysyłasz do OSM sam przyciskiem **Zapisz**. Wtyczka nic nie wysyła sama.
+- ☰ (prawy górny róg mapy) to menu warstw: asfalt, krawędzie, linie, oznakowanie, elementy skrzyżowań, DDR i chodniki, linie i punkty OSM, osie pasów.
 - 👁 (pod górnym paskiem) chowa nakładkę, a suwak obok ustawia przezroczystość asfaltu.
 - **tekstury** w górnym pasku włącza tekstury nawierzchni (kostka, płyty, żwir…). Domyślnie są wyłączone, bo przy wielu drogach obciążają komputer.
 - Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
 
 ## Zmiany
+- **0.1.2** – menu warstw ☰ w prawym górnym rogu mapy: asfalt, krawędzie, linie, oznakowanie, elementy skrzyżowań, DDR i chodniki, linie i punkty OSM, osie pasów, tekstury.
 - **0.1.1** – autostrady i drogi ekspresowe (z łącznicami) rysowane jak reszta dróg. Jeśli masz też wtyczkę „Pasy w iD”, wyłącz ją w górnym pasku, żeby autostrady nie rysowały się dwa razy.
 - **0.1.0** – pierwsza wersja testowa.
 
