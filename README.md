@@ -1,8 +1,8 @@
 # 🚲 Rowery i piesi w iD
 
-**Najnowsza wersja: <!--w-->0.1.14<!--/w-->** · <!--d-->2026-12-06<!--/d-->
+**Najnowsza wersja: <!--w-->0.1.15<!--/w-->** · <!--d-->2026-12-06<!--/d-->
 
-## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.14<!--/w-->, zip)](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.14)
+## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.15<!--/w-->, zip)](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.15)
 
 Potem: rozpakuj → `chrome://extensions` → Tryb dewelopera → Załaduj rozpakowane ([instrukcja z obrazkami niżej](#instalacja-w-chrome--edge-krok-po-kroku)).
 
@@ -14,7 +14,7 @@ Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstree
 
 ## Pobierz
 
-**[⬇️ rowery-w-id.zip](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.14)** – plik pobierze się od razu.
+**[⬇️ rowery-w-id.zip](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.15)** – plik pobierze się od razu.
 
 ## Instalacja w Chrome / Edge (krok po kroku)
 
@@ -57,6 +57,7 @@ Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://ex
 - Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
 
 ## Zmiany
+- **0.1.15** – koniec pasa rowerowego w jezdni ucięty prosto, pas rowerowy przez skrzyżowanie cały czerwony, rondo z drogi rowerowej, wróciły symbole rowerów i pieszych, pola z + / − zamiast suwaków, bez osi pasów.
 - **0.1.14** – wyraźnie widać, co wybrane (Strony, Rodzaj, rodzaj pasa): wybrane z ramką i ✓, reszta wyszarzona.
 - **0.1.13** – czytelne przyciski rodzaju pasa (BUS, rower, pieszy) w ciemnym stylu.
 - **0.1.12** – ciemny styl jak iD, kafle pasów z tłem i ramką, pasy rowerowe oznaczone (kraw. / lanes) i zapisywane tym samym sposobem, prostsze Strony, oznakowanie przejścia osobno dla pieszych i rowerów.
