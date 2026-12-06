@@ -1,8 +1,8 @@
 # 🚲 Rowery i piesi w iD
 
-**Najnowsza wersja: <!--w-->0.1.19<!--/w-->** · <!--d-->2026-12-06<!--/d-->
+**Najnowsza wersja: <!--w-->0.1.20<!--/w-->** · <!--d-->2026-12-06<!--/d-->
 
-## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.19<!--/w-->, zip)](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.19)
+## [⬇️ POBIERZ WTYCZKĘ (wersja <!--w-->0.1.20<!--/w-->, zip)](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.20)
 
 Potem: rozpakuj → `chrome://extensions` → Tryb dewelopera → Załaduj rozpakowane ([instrukcja z obrazkami niżej](#instalacja-w-chrome--edge-krok-po-kroku)).
 
@@ -14,7 +14,7 @@ Wtyczka do przeglądarki (Chrome, Edge, Firefox) dla edytora **iD** na openstree
 
 ## Pobierz
 
-**[⬇️ rowery-w-id.zip](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.19)** – plik pobierze się od razu.
+**[⬇️ rowery-w-id.zip](https://raw.githubusercontent.com/VoyteckPL/rowery-i-piesi-w-id/main/pobierz/rowery-w-id.zip?v=0.1.20)** – plik pobierze się od razu.
 
 ## Instalacja w Chrome / Edge (krok po kroku)
 
@@ -57,6 +57,7 @@ Pobierz nowy zip, rozpakuj go w miejsce starego folderu, a potem na `chrome://ex
 - Wskazówka: klawisz **W** w iD przełącza cienkie linie (tryb szkieletowy), wtedy lepiej widać to, co rysuje wtyczka.
 
 ## Zmiany
+- **0.1.20** – sierżanty na wybranym pasie (cycleway:lanes=…|shared_lane|…), pod prąd, gęściej; kontraruch rowerów (oneway:bicycle=no).
 - **0.1.19** – sierżant P-27: rower w poprzek pasa, strzałki w kierunku jazdy.
 - **0.1.18** – zebra P-10 tak szeroka jak chodnik przejścia (nie nachodzi na linie zatrzymania).
 - **0.1.17** – sierżanty P-27 (cycleway=shared_lane), droga rowerowa nie łączy się z pasem po drugiej stronie jezdni, znacznik osi nad przekrojem.
